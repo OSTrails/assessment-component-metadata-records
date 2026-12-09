@@ -32,17 +32,27 @@
     
     dcat:version "1.0.0"^^xsd:string ;
     
-    dcterms:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    
+    
+    
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     ftr:status "Active"@en ;
      
     dcat:endpointURL <https://fair-tests.fairsharing.org/test/ft_i2_m_db_adopts_terminologies> ;
-    dcat:endpointDescription <https://fair-tests.fairsharing.org/ft_i2_m_db_adopts_terminologies/api> ;
+    dcat:endpointDescription <https://fair-tests.fairsharing.org/test_descriptions/ft_i2_m_db_adopts_terminologies/api> ;
     
     doap:repository <https://github.com/FAIRsharing/FAIR-Tests> ;
     ftr:supportedBy <https://tools.ostrails.eu/champion>; 
     
     dpv:IsApplicableFor <https://vocabularies.coar-repositories.org/resource_types/c_1843/>;
-    dcterms:creator <https://fairsharing.org/organisations/2281>; 
+
+    
+    
+    
+    
+    dcterms:creator <https://fairsharing.org/organisations/2281> ;
+
+
     
     
     
@@ -67,6 +77,8 @@
 <https://ostrails.github.io/assessment-component-metadata-records/metric/FM_I2_FS_UsesTerminologies.ttl> a dqv:Metric, ftr:Metric, dcat:Resource;
     rdfs:label "FAIR Metric - I2 - Metadata - Resource adopts FAIR-supporting terminologies"^^xsd:string ;
     dcterms:identifier "https://ostrails.github.io/assessment-component-metadata-records/metric/FM_I2_FS_UsesTerminologies.ttl"^^xsd:string .
+
+
 
 
 
