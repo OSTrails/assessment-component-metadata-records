@@ -32,17 +32,27 @@
     
     dcat:version "1.0.0"^^xsd:string ;
     
-    dcterms:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    
+    
+    
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     ftr:status "Active"@en ;
      
     dcat:endpointURL <https://fair-tests.fairsharing.org/test/ft_i1_m_db_sem_formats> ;
-    dcat:endpointDescription <https://fair-tests.fairsharing.org/ft_i1_m_db_sem_formats/api> ;
+    dcat:endpointDescription <https://fair-tests.fairsharing.org/test_descriptions/ft_i1_m_db_sem_formats/api> ;
     
     doap:repository <https://github.com/FAIRsharing/FAIR-Tests> ;
     ftr:supportedBy <https://tools.ostrails.eu/champion>; 
     
     dpv:IsApplicableFor <https://vocabularies.coar-repositories.org/resource_types/c_1843/>;
-    dcterms:creator <https://fairsharing.org/organisations/2281>; 
+
+    
+    
+    
+    
+    dcterms:creator <https://fairsharing.org/organisations/2281> ;
+
+
     
     
     
@@ -69,6 +79,8 @@
 <https://ostrails.github.io/assessment-component-metadata-records/metric/FM_I1_FS_DbSemFormats.ttl> a dqv:Metric, ftr:Metric, dcat:Resource;
     rdfs:label "FAIR Metric - I1 - Metadata - Database adopts semantic knowledge representation languages (registry evaluation)"^^xsd:string ;
     dcterms:identifier "https://ostrails.github.io/assessment-component-metadata-records/metric/FM_I1_FS_DbSemFormats.ttl"^^xsd:string .
+
+
 
 
 
